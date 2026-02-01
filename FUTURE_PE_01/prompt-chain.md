@@ -1,0 +1,1 @@
+Generate 5 click-worthy YouTube video titles for the niche "Quick Healthy Breakfast Ideas for Busy People". Make them under 60 characters, SEO-friendly with words like "healthy breakfast", "quick", "easy". Include numbers and emotional hooks.
